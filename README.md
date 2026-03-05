@@ -23,7 +23,7 @@ A digital wallet platform wanted to understand **how customers behave after thei
 | Metric | Value |
 |---|---|
 | Transactions analyzed | 5,000 (4,755 successful) |
-| Cohorts defined | 7 (Aug 2023 – Feb 2024) |
+| Cohorts defined | 8 (Aug 2023 – Aug 2024) |
 | Unique users (month 1) | ~2,500+ |
 | Retention focus | Monthly return rate by cohort |
 | Cashback vs no cashback | Retention comparison by segment |
